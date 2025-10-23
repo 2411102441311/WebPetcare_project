@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Petshop & Grooming Hewan</title>
+    <link rel="stylesheet" href="style.css">
+
+    <script>
+  // ambil elemen-elemen HTML
+  const selectLayanan = document.getElementById('layananSelect');
+  const tombolCari = document.getElementById('tombolCari');
+  const hasil = document.getElementById('hasilPilihan');
+  const lokasi = document.getElementById('lokasiInput');
+
+  // ketika pilihan layanan berubah
+  selectLayanan.addEventListener('change', function() {
+    if (selectLayanan.value !== "") {
+      hasil.textContent = "Kamu memilih layanan " + selectLayanan.value + " 🐾";
+    } else {
+      hasil.textContent = "";
+    }
+  });
+
+  // ketika tombol diklik
+  tombolCari.addEventListener('click', function() {
+    const layanan = selectLayanan.value;
+    const tempat = lokasi.value;
+
+    if (layanan === "" || tempat === "") {
+      alert("Isi dulu layanan dan lokasi, ya!");
+    } else {
+      alert("Mencari " + layanan + " di " + tempat + "...");
+    }
+  });
+</script>
+</head>
+
+<body>
+    <script>
+        alert("Selamat datang di PetCare!");
+    </script>
+
+</main>
+    <header>
+        <h1>🐾 Selamat Datang di Petshop Kami 🐾</h1>
+
+        <!-- Script Java -->
+         <script src="script.js"></script>
+        <nav>
+            <a href="about.html">About Us</a>
+            <a href="layanan.html">Layanan</a>
+            <a href="paket.html">Paket</a>
+            <a href="daftar-hewan.html">Daftar Hewan</a>
+            <a href="Form Registrasi.html">Registrasi</a>
+            <a href="konfirmasi.html">Konfirmasi</a>
+            <a href="jadwal.html">Kontak Kami</a>
+            <a href="testimoni.html">Testimoni</a>
+            <a href="artikel1.html">Artikel</a>
+            <a href="galeri.html">Galeri</a>
+            <a href="kontak.html">Kontak</a>
+        </nav>
+    </header>
+
+    <main>
+        <section class="hero">
+            <h2>Selamat datang di PetCare Grooming</h2>
+            <p>Kami melayani grooming profesional untuk anjing, kucing, dan hewan kecil lain. Registrasi mudah - pilih paket, isi formulir, dan pilih jadwal.</p>
+            <p><a class="btn" href="Form Registrasi.html">Daftar Sekarang</a></p>
+        </section>
+        
+        <section>
+            <h3>Kenapa Pilih Kami?</h3>
+            <ul>
+                <li>Groomer bersertifikat</li>
+                <li>Ruang steril & aman</li>
+                <li>Produk ramah hewan</li>
+                <li>Jadwal fleksibel</li>
+            </ul>
+        </section>
+
+        <section style="text-align:center; padding:40px; background:#f9f9f9;">
+  <h2 style="font-size:28px;">Dapatkan layanan untuk penitipan & grooming hewan di Indonesia</h2>
+  <p style="color:#555;">Cari layanan terbaik untuk anjing, kucing, dan hewan kesayanganmu.</p>
+
+  <!-- Form Pencarian -->
+  <div style="display:flex; justify-content:center; gap:10px; margin-top:20px; flex-wrap:wrap;">
+    <select id="layananSelect" style="padding:10px; width:200px; border-radius:5px;">
+      <option value="">Saya mencari...</option>
+      <option value="Penitipan Anjing">Penitipan Anjing</option>
+      <option value="Grooming Hewan">Grooming Hewan</option>
+      <option value="Penjaga Hewan di Rumah">Penjaga Hewan di Rumah</option>
+      <option value="Perawat Anjing Berjalan">Perawat Anjing Berjalan</option>
+      <option value="Pengantar Peralatan">Pengantar Peralatan</option>
+    </select>
+
+    <input type="text" placeholder="Masukkan Lokasi..." 
+           style="padding:10px; width:200px; border-radius:5px;">
+
+    <button id="tombolCari" style="background:#ff914d; color:white; border:none; padding:10px 20px; border-radius:5px; cursor:pointer;">
+      Telusuri
+    </button>
+  </div>
+
+  <!-- Hasil Pilihan layanan -->
+    <p id="hasilPilihan" style="margin-top: 20px; font-weight: bold; color: #444;"></p>
+</section>
+
+<!-- Bagian Layanan dengan Ikon -->
+<section style="display:flex; justify-content:center; flex-wrap:wrap; gap:30px; padding:20px;">
+  <div style="text-align:center; width:150px;">
+    <img src="https://cdn-icons-png.flaticon.com/512/616/616408.png" alt="Penitipan Anjing" width="70">
+    <h4>Penitipan Anjing</h4>
+  </div>
+
+  <div style="text-align:center; width:150px;">
+    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSUbpkTYwpHazyk_Yj26UsA1MDqxqkSCMQSGA&s" alt="Penjaga Hewan di Rumah" width="70">
+    <h4>Penjaga Hewan di Rumah</h4>
+  </div>
+
+  <div style="text-align:center; width:150px;">
+    <img src="https://cdn-icons-png.freepik.com/512/12482/12482716.png" alt="Grooming Hewan" width="70">
+    <h4>Grooming Hewan</h4>
+  </div>
+
+  <div style="text-align:center; width:150px;">
+    <img src="https://cdn-icons-png.flaticon.com/512/616/616554.png" alt="Perawat Anjing Berjalan" width="70">
+    <h4>Perawat Anjing Berjalan</h4>
+  </div>
+
+  <div style="text-align:center; width:150px;">
+    <img src="https://img.freepik.com/vektor-premium/set-aksesori-dan-makanan-hewan-peliharaan-perlengkapan-anjing-dan-kucing-peralatan-toko-hewan-peliharaan-mainan-mangkuk-rumah-kandang_625536-2781.jpg" alt="Pengantar Peralatan" width="70">
+    <h4>Pengantar Peralatan</h4>
+  </div>
+</section>
+    </main>
+
+<main>
+  <footer class="footer">
+    <div class="footer-container">
+      <div class="footer-column">
+        <h4>PETBACKER</h4>
+        <UL>
+          <li><a href="#">Tentang Kami</a></li>
+          <li><a href="#">Pusat Bantuan</a></li>
+          <li><a href="#">Syarat Penggunaan</a></li>
+          <li><a href="#">Kebijakan Privasi</a></li>
+        </UL>
+      </div>
+
+      <div class="footer-column">
+        <h4>PET CINTA</h4>
+        <ul>
+          <li><a href="#">Jadilah Pet Sitters</a></li>
+          <li><a href="#">Jadilah Dog Walker</a></li>
+          <li><a href="#">Aplikasi Pet Grooming</a></li>
+          <li><a href="#">Program Penyelamatan Hewan</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-column">
+        <h4>LAYANAN PET</h4>
+        <ul>
+          <li><a href="#">Penitipan Hewan</a></li>
+          <li><a href="#">Penjaga Hewan</a></li>
+          <li><a href="#">Pengantar Hewan Peliharaan</a></li>
+          <li><a href="#">Grooming Hewan</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-column">
+        <h4>HUBUNGI KAMI</h4>
+        <ul>
+          <li><a href="#">Bicaralah Dengan Kami</a></li>
+        </ul>
+        <h4>TERHUBUNG DENGAN KAMI</h4>
+
+        <DIV class="social-icons">
+          <a href="#"><img src="https://cdn-icons-png.flaticon.com/512/733/733547.png" alt="Facebook"></a>
+          <a href="#"><img src="https://cdn-icons-png.flaticon.com/512/733/733558.png" alt="Instagram"></a>
+          <a href="#"><img src="https://cdn-icons-png.flaticon.com/512/733/733579.png" alt="Twitter"></a>
+          <a href="#"><img src="https://cdn-icons-png.flaticon.com/512/3046/3046127.png" alt="TikTok"></a>
+        </DIV>
+      </div>
+    </div>
+  </footer>
+</main>
+
+    <footer>
+        <p class="footer-bottom">&copy; 2025 PetCare Grooming • Jalan Jend.M.Yusuf No. 59 • Telp: 0812-xxxx-xxxx</p>
+    </footer>
+</body>
+</html>
